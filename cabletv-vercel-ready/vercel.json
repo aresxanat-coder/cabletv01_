@@ -1,0 +1,15 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/cabletv-welcome.html"
+    }
+  ],
+  "functions": {
+    "api/**/*.js": {
+      "includeFiles": "env/admin.env"
+    }
+  }
+}
